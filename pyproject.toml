@@ -1,0 +1,27 @@
+[project]
+name = "shoplearn"
+version = "1.0.0"
+description = "Lab 08: a Q-learning shop manager that saves, resumes and evaluates its training"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==2.3.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==8.4.2",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["shoplearn"]
+py-modules = ["lab08_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
