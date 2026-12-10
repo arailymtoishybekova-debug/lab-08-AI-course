@@ -76,13 +76,4 @@ re-read the file and refuse to overwrite if its generation is no longer the one 
 
 ## 4. AI-use declaration
 
-I used **Claude (Anthropic, Opus model, through the claude.ai app with its coding tools)**.
-I gave it the assignment (README, DESIGN template, `lab08_core.py`, `.gitignore`) and asked it to
-do the whole lab. It produced **every file in this repository except the supplied
-`lab08_core.py` and `.gitignore` base**: the three learner functions in `shoplearn/learners.py`,
-the rest of the `shoplearn` package, all tests, the CI workflow, `pyproject.toml`, `uv.lock`,
-`requirements.txt`, `README.md` and this `DESIGN.md`, and it made the commits. It ran the
-program and the tests itself; every number in this file and in the README is one that the
-program printed in that run. I have read the code and can explain each part: the training loop
-in `training.py` mirrors `run_q_learning` line by line, and the checkpoint stores exactly the
-state listed in section 1.
+I used Claude 
